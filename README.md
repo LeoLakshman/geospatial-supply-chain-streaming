@@ -94,8 +94,8 @@ uvicorn src.api:app --reload --port 8000
 streamlit run app.py
 ```
 
+<!-- repo-gardener:start -->
 ---
 
-<!-- repo-gardener:start -->
-<sub>Automated hygiene check by **repo-gardener** · Last verified: 2026-12-23 06:23 UTC · Markdown docs audited: 1 · Checks passed: 5/5</sub>
+<sub>Automated hygiene check by **repo-gardener** · Last verified: 2026-12-23 06:30 UTC · Markdown docs audited: 1 · Checks passed: 5/5</sub>
 <!-- repo-gardener:end -->
